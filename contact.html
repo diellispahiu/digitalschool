@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – AI Horizons</title>
+    <meta name="description" content="Get in touch with the AI Horizons team.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <h1>AI Horizons</h1>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About AI</a></li>
+                    <li><a href="index.html#tech">Technologies</a></li>
+                    <li><a href="index.html#apps">Applications</a></li>
+                    <li><a href="index.html#future">Future</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="section section-dark">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p class="text-center" style="max-width: 600px; margin: 0 auto 2rem; opacity: 0.9;">
+                Have questions, feedback, or interest in collaborating? We'd love to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="form-wrapper">
+                <form id="contactForm" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Brief summary of your message">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block">Send Message</button>
+                </form>
+                <div id="formResponse" class="mt-2" style="display:none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>AI Horizons</h3>
+                    <p>Exploring the frontier of artificial intelligence through education, discussion, and innovation.</p>
+                </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About AI</a></li>
+                        <li><a href="index.html#tech">Technologies</a></li>
+                        <li><a href="index.html#apps">Applications</a></li>
+                        <li><a href="index.html#future">Future</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Follow Us</h4>
+                    <ul class="social-list">
+                        <li><a href="#" aria-label="Twitter">🐦 Twitter</a></li>
+                        <li><a href="#" aria-label="LinkedIn">💼 LinkedIn</a></li>
+                        <li><a href="#" aria-label="GitHub">💻 GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> AI Horizons. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contactForm');
+            const responseDiv = document.getElementById('formResponse');
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    // Simulate sending (in real app you'd use Fetch/AJAX to a backend)
+                    responseDiv.style.display = 'block';
+                    responseDiv.style.backgroundColor = '#d1fae5';
+                    responseDiv.style.color = '#065f46';
+                    responseDiv.style.padding = '1rem';
+                    responseDiv.style.borderRadius = 'var(--radius)';
+                    responseDiv.textContent = 'Thank you! Your message has been received.';
+                    form.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>

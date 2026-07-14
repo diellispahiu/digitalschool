@@ -3,38 +3,254 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Insights Hub</title>
-    <link rel="stylesheet" href="style.css">
+    <title>AI Horizons – Exploring the Future of Intelligence</title>
+    <meta name="description" content="A comprehensive guide to Artificial Intelligence: fundamentals, technologies, applications, future trends, and learning resources.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="top-section">
-        <h1>Artificial Intelligence Hub</h1>
-        <p>Exploring the future of intelligent machines</p>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <h1>AI Horizons</h1>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-toggle" aria-label="Toggle navigation">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About AI</a></li>
+                    <li><a href="#tech">Technologies</a></li>
+                    <li><a href="#apps">Applications</a></li>
+                    <li><a href="#future">Future</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main class="middle-section">
-        <section>
-            <h2>What is AI?</h2>
-            <p>Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think and learn like humans.</p>
-        </section>
-        <section>
-            <h2>Applications</h2>
-            <ul>
-                <li>Healthcare: Diagnostics, drug discovery, personalized medicine</li>
-                <li>Finance: Fraud detection, algorithmic trading, risk management</li>
-                <li>Transportation: Autonomous vehicles, traffic optimization</li>
-                <li>Entertainment: Recommendation systems, procedural content generation</li>
-            </ul>
-        </section>
-        <section>
-            <h2>Getting Started</h2>
-            <p>Interested in AI? Start by learning programming basics (Python), study machine learning fundamentals, and experiment with small projects.</p>
-        </section>
-    </main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Artificial Intelligence</h1>
+                <p class="lead">Exploring the science, technology, and impact of intelligent machines</p>
+                <a href="#about" class="btn-primary">Learn More</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://source.unsplash.com/random/1200x600/?artificial-intelligence,technology" alt="AI visualization">
+            </div>
+        </div>
+    </section>
 
-    <footer class="bottom-section">
-        <p>&copy; 2025 AI Insights Hub. All rights reserved.</p>
-        <p>Follow us: <a href="#">Twitter</a> | <a href="#">GitHub</a> | <a href="#">LinkedIn</a></p>
+    <!-- About AI -->
+    <section id="about" class="section section-light">
+        <div class="container">
+            <h2 class="section-title">What is Artificial Intelligence?</h2>
+            <div class="grid-two-col">
+                <div class="text-content">
+                    <p>Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, problem‑solving, perception, and language understanding.</p>
+                    <p>AI systems can be classified into narrow AI (designed for specific tasks) and the hypothetical general AI that would possess the ability to understand and learn any intellectual task that a human being can.</p>
+                    <a href="#tech" class="btn-secondary">Explore Core Technologies →</a>
+                </div>
+                <div class="image-content">
+                    <img src="https://source.unsplash.com/random/800x600/?brain,network" alt="AI brain network">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Technologies -->
+    <section id="tech" class="section section-dark">
+        <div>
+            <h2 class="section-title">Core AI Technologies</h2>
+        </div>
+        <div class="container">
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">🧠</div>
+                    <h3>Machine Learning</h3>
+                    <p>Algorithms that enable computers to learn from data and improve over time without explicit programming.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🧠</div>
+                    <h3>Deep Learning</h3>
+                    <p>Neural networks with many layers that model complex patterns in data, powering vision, speech, and more.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🗣️</div>
+                    <h3>Natural Language Processing</h3>
+                    <p>Enables machines to understand, interpret, and generate human language.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">👁️</div>
+                    <h3>Computer Vision</h3>
+                    <p>Allows machines to interpret and make decisions based on visual input from the world.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🤖</div>
+                    <h3>Robotics</h3>
+                    <p>Combines AI with mechanical systems to create intelligent agents capable of performing tasks autonomously.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">⚙️</div>
+                    <h3>Reinforcement Learning</h3>
+                    <p>Agents learn optimal actions through trial‑and‑error interactions with an environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications -->
+    <section id="apps" class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Real‑World Applications</h2>
+            <div class="apps-grid">
+                <article class="app-card">
+                    <div class="app-icon">🏥</div>
+                    <h3>Healthcare</h3>
+                    <p>Diagnostic imaging, drug discovery, personalized treatment plans, and predictive analytics.</p>
+                </article>
+                <article class="app-card">
+                    <div class="app-icon">💰</div>
+                    <h3>Finance</h3>
+                    <p>Fraud detection, algorithmic trading, credit scoring, and robo‑advisors.</p>
+                </article>
+                <article class="app-card">
+                    <div class="app-icon">🚗</div>
+                    <h3>Transportation</h3>
+                    <p>Autonomous vehicles, traffic optimization, predictive maintenance, and route planning.</p>
+                </article>
+                <article class="app-card">
+                    <div class="app-icon">🏭</div>
+                    <h3>Manufacturing</h3>
+                    <p>Predictive maintenance, quality control, supply chain optimization, and collaborative robots.</p>
+                </article>
+                <article class="app-card">
+                    <div class="app-icon">📚</div>
+                    <h3>Education</h3>
+                    <p>Intelligent tutoring systems, automated grading, personalized learning paths, and language learning.</p>
+                </article>
+                <article class="app-card">
+                    <div class="app-icon">🌍</div>
+                    <h3>Environment</h3>
+                    <p>Climate modeling, wildlife conservation, precision agriculture, and pollution monitoring.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Trends -->
+    <section id="future" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">The Future of AI</h2>
+            <div class="future-grid">
+                <div class="future-card">
+                    <h3>Artificial General Intelligence (AGI)</h3>
+                    <p>Research toward machines that possess the ability to understand, learn, and apply knowledge across a wide range of tasks.</p>
+                </div>
+                <div class="future-card">
+                    <h3>AI Ethics & Governance</h3>
+                    <p>Frameworks to ensure fairness, transparency, accountability, and societal benefit as AI permeates society.</p>
+                </div>
+                <div class="future-card">
+                    <h3>AI‑augmented Creativity</h3>
+                    <p>Generative models creating art, music, literature, and design alongside human creators.</p>
+                </div>
+                <div class="future-card">
+                    <h3>Quantum AI</h3>
+                    <p>Leveraging quantum computing to accelerate machine learning algorithms and solve intractable problems.</p>
+                </div>
+            </div>
+            <a href="blog.html" class="btn-primary">Read Latest Insights →</a>
+        </div>
+    </section>
+
+    <!-- Blog Preview -->
+    <section class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Latest from the Blog</h2>
+            <div class="blogs-grid">
+                <!-- Blog Card 1 -->
+                <article class="blog-card">
+                    <img src="https://source.unsplash.com/random/400x250/?machine-learning,robot" alt="Machine learning">
+                    <div class="blog-content">
+                        <h3>Understanding Neural Networks</h3>
+                        <p>A deep dive into how neural networks learn patterns from data and power modern AI.</p>
+                        <a href="blog.html#neural-nets" class="btn-sm">Read more</a>
+                    </div>
+                </article>
+                <!-- Blog Card 2 -->
+                <article class="blog-card">
+                    <img src="https://source.unsplash.com/random/400x250/?ethics,ai" alt="AI ethics">
+                    <div class="blog-content">
+                        <h3>Ethics in AI Development</h3>
+                        <p>Exploring fairness, accountability, and transparency in machine learning systems.</p>
+                        <a href="blog.html#ethics" class="btn-sm">Read more</a>
+                    </div>
+                </article>
+                <!-- Blog Card 3 -->
+                <article class="blog-card">
+                    <img src="https://source.unsplash.com/random/400x250/?robotics,future" alt="Future robotics">
+                    <div class="blog-content">
+                        <h3>The Road to AGI</h3>
+                        <p>What milestones lie ahead on the path to artificial general intelligence?</p>
+                        <a href="blog.html#agi" class="btn-sm">Read more</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Dive Deeper?</h2>
+            <p>Explore tutorials, projects, and discussions on our blog and community.</p>
+            <a href="blog.html" class="btn-primary">Visit Blog</a>
+            <a href="contact.html" class="btn-secondary">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>AI Horizons</h3>
+                    <p>Exploring the frontier of artificial intelligence through education, discussion, and innovation.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About AI</a></li>
+                        <li><a href="#tech">Technologies</a></li>
+                        <li><a href="#apps">Applications</a></li>
+                        <li><a href="#future">Future</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Follow Us</h4>
+                    <ul class="social-list">
+                        <li><a href="#" aria-label="Twitter">🐦 Twitter</a></li>
+                        <li><a href="#" aria-label="LinkedIn">💼 LinkedIn</a></li>
+                        <li><a href="#" aria-label="GitHub">💻 GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> AI Horizons. All rights reserved.</p>
+            </div>
+        </div>
     </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
